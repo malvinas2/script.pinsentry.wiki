@@ -22,7 +22,7 @@ In order to configure which files or operations require the entry of the pin num
 * Settings
 That will present the main settings menu:
 <br />
-[[https://github.com/robwebset/repository.robwebset/raw/master/script.pinsentry/images/PinSentry-PermissionsScreen1.JPG|600px]]
+[[https://github.com/malvinas2/script.pinsentry/blob/master/resources/screenshot-02.jpg|600px]]
 <br />
 That will allow you to set values as follows:
 :'''Movies'''
