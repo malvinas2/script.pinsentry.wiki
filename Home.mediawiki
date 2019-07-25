@@ -11,7 +11,7 @@ After install you need to:
 == Pin Contol ==
 Whenever a user selects an item that has been protected by PinSentry they will be prompted with a dialog like the following:
 <br />
-[[https://github.com/robwebset/repository.robwebset/raw/master/script.pinsentry/images/PinSentry-PinDialog1.JPG|200px]]
+[[https://github.com/malvinas2/script.pinsentry/blob/master/resources/screenshot-01.jpg|200px]]
 <br />
 The correct pincode should be entered via the onscreen buttons or a remote control numeric pad in order to gain access. It you have "Allow Direction Keys In Pin Code" enabled in the settings then you can also use a pin code made up of Up, Down, Left and Right, this is useful if you have a remote control without numbers.
 <br />
